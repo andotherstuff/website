@@ -27,9 +27,6 @@ function createHeader() {
             <a href="about-us.html">About Us</a>
             <a href="index.html#foundry-projects">Projects</a>
             <a href="express-interest.html">Join Us</a>
-            <a href="https://opencollective.com/aos-collective" target="_blank" rel="noopener noreferrer">
-              Donate <span>↗</span>
-            </a>
           </div>
         </nav>
       </div>
@@ -55,7 +52,6 @@ function createFooter() {
             <a href="about-us.html">About Us</a>
             <a href="index.html#foundry-projects">Projects</a>
             <a href="express-interest.html">Join Us</a>
-            <a href="https://opencollective.com/aos-collective" target="_blank" rel="noopener noreferrer">Donate</a>
           </div>
         </div>
       </div>
